@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NF Ingobernable Diseno Ltda - Professional Advertising and Public Relations Services in Santa Maria, Brazil. Led by Natali Dezordi Fortes.">
+    <meta name="keywords" content="Advertising, Public Relations, Design, Brazil, Santa Maria, Natali Dezordi Fortes, Business Consulting">
+    <title>NF Ingobernable Diseno | Professional Advertising & PR</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+
+    <style>
+        /* =========================================
+           1. RESET & VARIABLES
+           ========================================= */
+        :root {
+            --primary-color: #1a1a1a;       /* Deep Black */
+            --secondary-color: #2d3436;     /* Charcoal */
+            --accent-color: #d63031;        /* Bold Red for "Ingobernable" vibe */
+            --text-light: #f5f6fa;          /* Off-white */
+            --text-gray: #b2bec3;           /* Muted text */
+            --bg-light: #ffffff;
+            --bg-off-white: #f9f9f9;
+            --transition: all 0.3s ease;
+            --container-width: 1200px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Manrope', sans-serif;
+            color: var(--primary-color);
+            line-height: 1.6;
+            background-color: var(--bg-light);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+            color: #555;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+            height: auto;
+        }
+
+        /* =========================================
+           2. UTILITIES
+           ========================================= */
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background-color: var(--accent-color);
+            color: var(--text-light);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 2px solid var(--accent-color);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--accent-color);
+        }
+
+        .section-header {
+            margin-bottom: 60px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+        }
+
+        .section-header .subtitle {
+            font-family: 'Manrope', sans-serif;
+            color: var(--accent-color);
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        /* =========================================
+           3. HEADER & NAVIGATION
+           ========================================= */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            z-index: 1000;
+            padding: 20px 0;
+        }
+
+        .nav-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-color);
+        }
+
+        .logo span {
+            color: var(--accent-color);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 40px;
+        }
+
+        .nav-links a {
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            color: var(--primary-color);
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-color);
+        }
+
+        /* =========================================
+           4. HERO SECTION (BLOCK 1)
+           ========================================= */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--text-light);
+        }
+
+        .hero-content {
+            max-width: 900px;
+            padding: 0 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+
+        .hero-content p {
+            font-size: 1.4rem;
+            color: #e0e0e0;
+            margin-bottom: 40px;
+            font-weight: 300;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* =========================================
+           5. ABOUT US (BLOCK 2)
+           ========================================= */
+        .about {
+            background-color: var(--bg-light);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-text {
+            padding-right: 20px;
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+            color: #4a4a4a;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image img {
+            border-radius: 4px;
+            box-shadow: 20px 20px 0px var(--bg-off-white);
+        }
+
+        .stat-box {
+            margin-top: 30px;
+            padding: 20px;
+            border-left: 4px solid var(--accent-color);
+            background: #f8f8f8;
+        }
+
+        .stat-box h4 {
+            margin-bottom: 5px;
+            font-size: 1.1rem;
+        }
+
+        /* =========================================
+           6. SERVICES (BLOCK 3)
+           ========================================= */
+        .services {
+            background-color: var(--secondary-color);
+            color: var(--text-light);
+        }
+
+        .services .section-header h2 {
+            color: var(--text-light);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 25px;
+            color: var(--accent-color);
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--text-light);
+        }
+
+        .service-card p {
+            color: var(--text-gray);
+            font-size: 1rem;
+        }
+
+        /* =========================================
+           7. ADVANTAGES / WHY US (BLOCK 4)
+           ========================================= */
+        .advantages {
+            background-color: var(--bg-off-white);
+        }
+
+        .adv-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+
+        .adv-item {
+            text-align: left;
+            background: #fff;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border-bottom: 3px solid transparent;
+            transition: var(--transition);
+        }
+
+        .adv-item:hover {
+            border-bottom-color: var(--accent-color);
+        }
+
+        .adv-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: rgba(0,0,0,0.05);
+            line-height: 1;
+            margin-bottom: -20px;
+            display: block;
+        }
+
+        .adv-item h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            margin-top: 20px;
+        }
+
+        /* =========================================
+           8. OUR PROCESS (BLOCK 5)
+           ========================================= */
+        .process {
+            background-color: var(--bg-light);
+        }
+
+        .process-wrapper {
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        /* Line connecting steps */
+        .process-wrapper::before {
+            content: '';
+            position: absolute;
+            top: 50px;
+            left: 10%;
+            right: 10%;
+            height: 2px;
+            background: #eaeaea;
+            z-index: 0;
+        }
+
+        .process-step {
+            flex: 1;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            min-width: 280px;
+        }
+
+        .step-icon {
+            width: 100px;
+            height: 100px;
+            background: #fff;
+            border: 2px solid var(--accent-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 30px auto;
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--accent-color);
+        }
+
+        .process-step h3 {
+            margin-bottom: 15px;
+        }
+
+        /* =========================================
+           9. CONTACT FORM (BLOCK 6)
+           ========================================= */
+        .contact-section {
+            background: linear-gradient(to right, #1a1a1a 50%, #f9f9f9 50%);
+        }
+
+        .contact-container {
+            display: flex;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+            background: #fff;
+        }
+
+        .contact-info-box {
+            flex: 1;
+            background: var(--primary-color);
+            color: var(--text-light);
+            padding: 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .contact-info-box h2 {
+            color: var(--text-light);
+            font-size: 2.5rem;
+        }
+
+        .contact-info-box p {
+            color: var(--text-gray);
+        }
+
+        .contact-details {
+            margin-top: 40px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+        }
+
+        .contact-item span {
+            color: var(--accent-color);
+            margin-right: 15px;
+            font-weight: 800;
+        }
+
+        .contact-form-box {
+            flex: 1.5;
+            padding: 60px;
+            background: #fff;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #eee;
+            background: #f9f9f9;
+            font-family: 'Manrope', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            background: #fff;
+        }
+
+        textarea.form-control {
+            height: 150px;
+            resize: none;
+        }
+
+        /* =========================================
+           10. FOOTER (BLOCK 7)
+           ========================================= */
+        footer {
+            background-color: #111;
+            color: #777;
+            padding: 60px 0 20px;
+            font-size: 0.9rem;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 40px;
+            border-bottom: 1px solid #222;
+        }
+
+        .footer-brand h4 {
+            color: var(--text-light);
+            font-size: 1.5rem;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+        }
+
+        /* =========================================
+           RESPONSIVE MEDIA QUERIES
+           ========================================= */
+        @media (max-width: 992px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .adv-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-section {
+                background: #f9f9f9;
+            }
+
+            .contact-container {
+                flex-direction: column;
+            }
+
+            .process-wrapper::before {
+                display: none;
+            }
+            
+            .hero-content h1 {
+                font-size: 3rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none; /* Mobile menu logic would go here */
+            }
+            
+            .section-header h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#" class="logo">NF <span>INGOBERNABLE</span></a>
+                <nav class="nav-links">
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#process">Process</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Strategic Design. Ungovernable Impact.</h1>
+            <p>We are NF Ingobernable Diseno — a Santa Maria-based creative powerhouse dedicated to disrupting the ordinary through strategic advertising and public relations that demand attention.</p>
+            <a href="#contact" class="btn">Start Your Project</a>
+        </div>
+    </section>
+
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Who We Are</span>
+                <h2>Bridging Science & Creativity</h2>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Located in the vibrant city of Santa Maria, Rio Grande do Sul, NF Ingobernable Diseno Ltda represents a new paradigm in professional advertising services. Under the principal leadership of Natali Dezordi Fortes, we have moved beyond traditional public relations to create campaigns that leave a lasting legacy.</p>
+                    
+                    <p>Our firm specializes in the intersection of professional scientific methodology and creative chaos. We believe that true design is not merely about aesthetics; it is about communicating a narrative that resonates deeply with your specific audience.</p>
+                    
+                    <p>With a focus on technical precision and artistic freedom, we help businesses navigate the complex landscape of modern media. We are not just service providers; we are the architects of your brand's future.</p>
+
+                    <div class="stat-box">
+                        <h4>Natali Dezordi Fortes</h4>
+                        <p style="margin-bottom: 0; font-size: 0.9rem;">Key Principal & Strategy Lead</p>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Creative Meeting in Santa Maria">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">What We Do</span>
+                <h2>Our Core Expertise</h2>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">&#9881;</div> <h3>Strategic Advertising</h3>
+                    <p>We craft comprehensive advertising strategies that align perfectly with your business goals. From digital media to traditional print, our campaigns are data-driven yet creatively unbound, ensuring your message reaches the right audience at the perfect moment.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">&#128227;</div> <h3>Public Relations (PR)</h3>
+                    <p>Building a reputation takes years, but we help you solidify it through expert PR management. We handle crisis communication, media outreach, and brand positioning with absolute professionalism to foster genuine connections with the public.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">&#9997;</div> <h3>Technical & Visual Design</h3>
+                    <p>We offer specialized technical services that combine scientific methodology with high-end visual design. Whether it is corporate identity or complex visual systems, our approach provides consulting that streamlines your visual communication.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="advantages section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Why Choose Us</span>
+                <h2>The Ingobernable Edge</h2>
+            </div>
+
+            <div class="adv-grid">
+                <div class="adv-item">
+                    <span class="adv-number">01</span>
+                    <h3>Local Roots, Global Standards</h3>
+                    <p>While we operate locally in Rio Grande do Sul, our strategies are world-class. We bring international standards of advertising to our local partners, ensuring your brand can compete on any stage.</p>
+                </div>
+
+                <div class="adv-item">
+                    <span class="adv-number">02</span>
+                    <h3>Scientific Precision Meets Art</h3>
+                    <p>We don't guess; we calculate and create. Our unique position in the professional and scientific services sector guarantees results based on analysis and metrics, not just intuition.</p>
+                </div>
+
+                <div class="adv-item">
+                    <span class="adv-number">03</span>
+                    <h3>Led by Expertise</h3>
+                    <p>Under the guidance of Natali Dezordi Fortes, our team adheres to strict professional standards while pushing creative boundaries. You get the safety of experience mixed with the thrill of innovation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="process section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">How We Work</span>
+                <h2>From Concept to Conquest</h2>
+            </div>
+
+            <div class="process-wrapper">
+                <div class="process-step">
+                    <div class="step-icon">1</div>
+                    <h3>Discovery & Analysis</h3>
+                    <p>We dive deep into your brand's DNA and market position to understand the unique challenges you face in the current landscape of Santa Maria and beyond.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-icon">2</div>
+                    <h3>Strategic Formulation</h3>
+                    <p>We design a bespoke roadmap, combining public relations tactics with high-impact advertising visuals tailored strictly to your specific business objectives.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-icon">3</div>
+                    <h3>Execution & Evolution</h3>
+                    <p>We launch your campaign with precision, continuously monitoring metrics and adapting strategies to ensure your brand remains dominant and relevant.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="contact-container">
+                
+                <div class="contact-info-box">
+                    <span class="subtitle" style="color: var(--accent-color);">Get in Touch</span>
+                    <h2>Ready to break the rules?</h2>
+                    <p style="margin-top: 20px;">Let's redefine your market presence. Send us your vision, and we will build the strategy.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span>ADDRESS:</span>
+                            <div>Santa Maria, Rio Grande Do Sul,<br>Brazil</div>
+                        </div>
+                        <div class="contact-item">
+                            <span>EMAIL:</span>
+                            <div>info@nfingobernablediseno.info</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-box">
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="Your Name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="name@company.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" class="form-control" placeholder="Consultation Request">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" class="form-control" placeholder="Tell us about your project goals..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h4>NF Ingobernable Diseno Ltda</h4>
+                </div>
+                <div class="footer-contact">
+                    <p>Santa Maria, RS, Brazil | info@nfingobernablediseno.info</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 NF Ingobernable Diseno Ltda. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
